@@ -1,4 +1,4 @@
-# 🤖 RPA Book Scraper Bot
+ RPA Book Scraper Bot
 
 A beginner-friendly **Robotic Process Automation (RPA)** bot written in Python.
 
